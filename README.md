@@ -9,6 +9,20 @@ O projeto permite cadastrar produtos, acompanhar quantidades em estoque, registr
 🔗 [Acessar o Sistema Natura](https://lucass-dev7.github.io/sistema-natura-/)
 
 > O sistema está publicado através do GitHub Pages e pode ser utilizado diretamente pelo navegador.
+
+ ## 📸 Demonstração visual
+
+### 🏠 Painel geral
+![Painel geral do Sistema Natura](screenshots/painel.png)
+
+### 📦 Controle de estoque
+![Tela de estoque do Sistema Natura](screenshots/estoque.png)
+
+### 🛒 Registro de vendas
+![Tela de vendas do Sistema Natura](screenshots/vendas.png)
+
+### 📊 Relatório mensal
+![Relatório mensal do Sistema Natura](screenshots/relatorio-mensal.png)
 ## 🚀 Funcionalidades
 
 - Cadastro de produtos
