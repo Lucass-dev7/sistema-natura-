@@ -4,6 +4,11 @@ Sistema desenvolvido para auxiliar no controle de estoque e vendas de uma consul
 
 O projeto permite cadastrar produtos, acompanhar quantidades em estoque, registrar vendas e visualizar informações de faturamento.
 
+## 🌐 Demonstração
+
+🔗 [Acessar o Sistema Natura](https://lucass-dev7.github.io/sistema-natura-/)
+
+> O sistema está publicado através do GitHub Pages e pode ser utilizado diretamente pelo navegador.
 ## 🚀 Funcionalidades
 
 - Cadastro de produtos
